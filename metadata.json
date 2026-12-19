@@ -1,0 +1,6 @@
+{
+  "name": "AegisDecept Lab — Context-Aware Adaptive Cyber Deception",
+  "description": "Context-aware adaptive cyber deception workbench featuring attacker behaviour profiling, weighted honeypot selection S(h|b,c), tamper-evident audit logging, and baseline ablation evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

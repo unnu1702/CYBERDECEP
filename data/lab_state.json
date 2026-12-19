@@ -1,0 +1,1322 @@
+{
+  "events": [
+    {
+      "schema_version": "1.0",
+      "event_id": "2303f940-0d6a-4071-a7ce-91570ffd637b",
+      "event_time": "2026-12-18T07:39:48.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.628Z",
+      "source_pseudonym": "src_ee48c347d4",
+      "decoy_id": "opencanary_low",
+      "target_service": "ftp",
+      "event_type": "port_probe_2121",
+      "features": {
+        "path": "/port/2121",
+        "path_category": "port_probe",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "ab39363e-05f2-4282-a1a0-85670257c619",
+      "event_time": "2026-12-18T07:39:50.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.630Z",
+      "source_pseudonym": "src_ee48c347d4",
+      "decoy_id": "opencanary_low",
+      "target_service": "ssh",
+      "event_type": "port_probe_2222",
+      "features": {
+        "path": "/port/2222",
+        "path_category": "port_probe",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "51b55dd7-0bdc-45a1-861c-b69023595f17",
+      "event_time": "2026-12-18T07:39:52.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.630Z",
+      "source_pseudonym": "src_ee48c347d4",
+      "decoy_id": "opencanary_low",
+      "target_service": "port_sweep",
+      "event_type": "port_probe_8080",
+      "features": {
+        "path": "/port/8080",
+        "path_category": "port_probe",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "3c3e84fa-5611-4a85-ae7b-5ad9e9ce22eb",
+      "event_time": "2026-12-18T07:39:54.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.630Z",
+      "source_pseudonym": "src_ee48c347d4",
+      "decoy_id": "opencanary_low",
+      "target_service": "http",
+      "event_type": "port_probe_8888",
+      "features": {
+        "path": "/port/8888",
+        "path_category": "port_probe",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "ed97019d-0d07-48ba-90e7-ed34d2dcf243",
+      "event_time": "2026-12-18T07:39:56.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.630Z",
+      "source_pseudonym": "src_ee48c347d4",
+      "decoy_id": "opencanary_low",
+      "target_service": "ftp",
+      "event_type": "port_probe_2121",
+      "features": {
+        "path": "/port/2121",
+        "path_category": "port_probe",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "3c6be0bf-052f-46fa-a27d-62ad9479b35c",
+      "event_time": "2026-12-18T07:39:58.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.630Z",
+      "source_pseudonym": "src_ee48c347d4",
+      "decoy_id": "opencanary_low",
+      "target_service": "port_sweep",
+      "event_type": "port_probe_8080",
+      "features": {
+        "path": "/port/8080",
+        "path_category": "port_probe",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "f5ff97a3-811c-44f6-a4d7-71f30adb05cc",
+      "event_time": "2026-12-18T07:40:02.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.630Z",
+      "source_pseudonym": "src_ee48c347d4",
+      "decoy_id": "vuln_web_api",
+      "target_service": "http_api",
+      "event_type": "http_request",
+      "features": {
+        "path": "/robots.txt",
+        "path_category": "general",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "06bdd1be-d3aa-4129-820f-15a7abe7a109",
+      "event_time": "2026-12-18T07:40:04.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.632Z",
+      "source_pseudonym": "src_ee48c347d4",
+      "decoy_id": "vuln_web_api",
+      "target_service": "http_api",
+      "event_type": "http_request",
+      "features": {
+        "path": "/sitemap.xml",
+        "path_category": "general",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "e6c51b0c-5203-48d4-8f79-ef7f13560a2b",
+      "event_time": "2026-12-18T07:40:06.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.632Z",
+      "source_pseudonym": "src_ee48c347d4",
+      "decoy_id": "vuln_web_api",
+      "target_service": "http_api",
+      "event_type": "http_request",
+      "features": {
+        "path": "/api/v1",
+        "path_category": "general",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "bf78a5a0-82b7-494b-a379-dcc651b505f3",
+      "event_time": "2026-12-18T07:40:08.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.632Z",
+      "source_pseudonym": "src_ee48c347d4",
+      "decoy_id": "vuln_web_api",
+      "target_service": "http_api",
+      "event_type": "http_request",
+      "features": {
+        "path": "/swagger.json",
+        "path_category": "general",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "b5eb266d-f6e4-49c4-8efe-b75db1f506a6",
+      "event_time": "2026-12-18T07:45:48.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.633Z",
+      "source_pseudonym": "src_3bf13a1c72",
+      "decoy_id": "cowrie_ssh",
+      "target_service": "ssh",
+      "event_type": "cowrie.login.failed",
+      "features": {
+        "path": "/ssh",
+        "path_category": "ssh_session",
+        "auth_outcome": "failed",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "6cda9401-da7d-4842-8858-eeb2b75c452b",
+      "event_time": "2026-12-18T07:45:51.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.633Z",
+      "source_pseudonym": "src_3bf13a1c72",
+      "decoy_id": "cowrie_ssh",
+      "target_service": "ssh",
+      "event_type": "cowrie.login.failed",
+      "features": {
+        "path": "/ssh",
+        "path_category": "ssh_session",
+        "auth_outcome": "failed",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "26ec914b-0f29-4678-8fad-0432c273dfa9",
+      "event_time": "2026-12-18T07:45:54.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.633Z",
+      "source_pseudonym": "src_3bf13a1c72",
+      "decoy_id": "cowrie_ssh",
+      "target_service": "ssh",
+      "event_type": "cowrie.login.failed",
+      "features": {
+        "path": "/ssh",
+        "path_category": "ssh_session",
+        "auth_outcome": "failed",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "a706acb5-2c5a-4117-ba70-0f2a45c9e739",
+      "event_time": "2026-12-18T07:45:57.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.633Z",
+      "source_pseudonym": "src_3bf13a1c72",
+      "decoy_id": "cowrie_ssh",
+      "target_service": "ssh",
+      "event_type": "cowrie.login.failed",
+      "features": {
+        "path": "/ssh",
+        "path_category": "ssh_session",
+        "auth_outcome": "failed",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "f029a23c-3d70-44c2-af2d-573ad3e028aa",
+      "event_time": "2026-12-18T07:46:00.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.633Z",
+      "source_pseudonym": "src_3bf13a1c72",
+      "decoy_id": "cowrie_ssh",
+      "target_service": "ssh",
+      "event_type": "cowrie.login.failed",
+      "features": {
+        "path": "/ssh",
+        "path_category": "ssh_session",
+        "auth_outcome": "failed",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "7048a73e-cd49-4bea-9516-8613161bf0b2",
+      "event_time": "2026-12-18T07:46:03.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.633Z",
+      "source_pseudonym": "src_3bf13a1c72",
+      "decoy_id": "cowrie_ssh",
+      "target_service": "ssh",
+      "event_type": "cowrie.login.failed",
+      "features": {
+        "path": "/ssh",
+        "path_category": "ssh_session",
+        "auth_outcome": "failed",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "97268023-719b-40f7-9497-1268ee6e1985",
+      "event_time": "2026-12-18T07:46:06.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.633Z",
+      "source_pseudonym": "src_3bf13a1c72",
+      "decoy_id": "cowrie_ssh",
+      "target_service": "ssh",
+      "event_type": "cowrie.login.failed",
+      "features": {
+        "path": "/ssh",
+        "path_category": "ssh_session",
+        "auth_outcome": "failed",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "cea8c01d-206c-4f78-bccd-99006eee1fdc",
+      "event_time": "2026-12-18T07:46:09.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.633Z",
+      "source_pseudonym": "src_3bf13a1c72",
+      "decoy_id": "cowrie_ssh",
+      "target_service": "ssh",
+      "event_type": "cowrie.login.failed",
+      "features": {
+        "path": "/ssh",
+        "path_category": "ssh_session",
+        "auth_outcome": "failed",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "13d590ad-c6a7-4688-8e7c-b434e47eac36",
+      "event_time": "2026-12-18T07:50:48.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.634Z",
+      "source_pseudonym": "src_efb3d84564",
+      "decoy_id": "vuln_web_api",
+      "target_service": "http_api",
+      "event_type": "http_request",
+      "features": {
+        "path": "/api/users",
+        "path_category": "users_api",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "ff1b4e15-a8fb-4bd0-914b-6761cf9bde62",
+      "event_time": "2026-12-18T07:50:52.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.634Z",
+      "source_pseudonym": "src_efb3d84564",
+      "decoy_id": "vuln_web_api",
+      "target_service": "http_api",
+      "event_type": "http_request",
+      "features": {
+        "path": "/api/files",
+        "path_category": "files_api",
+        "auth_outcome": "none",
+        "exploit_indicator": true,
+        "exploit_type": "path_traversal",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "b9d03f8d-f4c6-4fd5-b48f-9939f3a6227b",
+      "event_time": "2026-12-18T07:50:56.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.634Z",
+      "source_pseudonym": "src_efb3d84564",
+      "decoy_id": "vuln_web_api",
+      "target_service": "http_api",
+      "event_type": "http_request",
+      "features": {
+        "path": "/admin",
+        "path_category": "admin",
+        "auth_outcome": "none",
+        "exploit_indicator": true,
+        "exploit_type": "xss",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "5505bdaa-0798-4ee5-b118-9a5c237ac5ca",
+      "event_time": "2026-12-18T07:51:00.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.634Z",
+      "source_pseudonym": "src_efb3d84564",
+      "decoy_id": "vuln_web_api",
+      "target_service": "http_api",
+      "event_type": "http_request",
+      "features": {
+        "path": "/api/users",
+        "path_category": "users_api",
+        "auth_outcome": "none",
+        "exploit_indicator": true,
+        "exploit_type": "sqli",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "0fe1f14b-1d74-4bf6-9ee5-3f545285f41f",
+      "event_time": "2026-12-18T07:54:48.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.634Z",
+      "source_pseudonym": "src_b69911876a",
+      "decoy_id": "cowrie_ssh",
+      "target_service": "ssh",
+      "event_type": "cowrie.login.success",
+      "features": {
+        "path": "/ssh",
+        "path_category": "ssh_session",
+        "auth_outcome": "success",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "d7eabcd4-6932-432a-b5cc-13b0ed360598",
+      "event_time": "2026-12-18T07:54:53.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.635Z",
+      "source_pseudonym": "src_b69911876a",
+      "decoy_id": "cowrie_ssh",
+      "target_service": "ssh",
+      "event_type": "cowrie.command.input",
+      "features": {
+        "path": "/ssh",
+        "path_category": "ssh_session",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "host_discovery"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "af3b7a9a-61ab-4072-b277-e38d01f85833",
+      "event_time": "2026-12-18T07:54:58.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.635Z",
+      "source_pseudonym": "src_b69911876a",
+      "decoy_id": "cowrie_ssh",
+      "target_service": "ssh",
+      "event_type": "cowrie.command.input",
+      "features": {
+        "path": "/ssh",
+        "path_category": "ssh_session",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "host_discovery"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "627e3dee-b061-41d0-b84f-619e7d37d854",
+      "event_time": "2026-12-18T07:55:03.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.635Z",
+      "source_pseudonym": "src_b69911876a",
+      "decoy_id": "cowrie_ssh",
+      "target_service": "ssh",
+      "event_type": "cowrie.command.input",
+      "features": {
+        "path": "/ssh",
+        "path_category": "ssh_session",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "priv_esc_or_download"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "34652f3d-5050-4400-9faa-649157904b66",
+      "event_time": "2026-12-18T07:55:08.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.635Z",
+      "source_pseudonym": "src_b69911876a",
+      "decoy_id": "cowrie_ssh",
+      "target_service": "ssh",
+      "event_type": "cowrie.command.input",
+      "features": {
+        "path": "/ssh",
+        "path_category": "ssh_session",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "host_discovery"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "8f56883b-b27b-4c26-b0b8-537bcfe72aad",
+      "event_time": "2026-12-18T07:55:13.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.635Z",
+      "source_pseudonym": "src_b69911876a",
+      "decoy_id": "cowrie_ssh",
+      "target_service": "ssh",
+      "event_type": "cowrie.command.input",
+      "features": {
+        "path": "/ssh",
+        "path_category": "ssh_session",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "priv_esc_or_download"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "b6a480a2-f182-49d8-8ff3-b625599b7cfb",
+      "event_time": "2026-12-18T07:56:48.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.635Z",
+      "source_pseudonym": "src_d39dc00cd8",
+      "decoy_id": "vuln_web_api",
+      "target_service": "http_api",
+      "event_type": "health_check",
+      "features": {
+        "path": "/health",
+        "path_category": "health",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "cc1a8a70-7f7a-408b-aee1-df7f1a92c233",
+      "event_time": "2026-12-18T07:57:08.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.635Z",
+      "source_pseudonym": "src_d39dc00cd8",
+      "decoy_id": "vuln_web_api",
+      "target_service": "http_api",
+      "event_type": "health_check",
+      "features": {
+        "path": "/health",
+        "path_category": "health",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "4fdbd2ea-3e1e-4b45-88b2-bde62ca0e65e",
+      "event_time": "2026-12-18T07:57:28.626Z",
+      "ingestion_time": "2026-12-18T07:57:48.635Z",
+      "source_pseudonym": "src_d39dc00cd8",
+      "decoy_id": "vuln_web_api",
+      "target_service": "http_api",
+      "event_type": "health_check",
+      "features": {
+        "path": "/health",
+        "path_category": "health",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "94e71069-554c-4218-bc15-cfd528cbffd1",
+      "event_time": "2026-12-18T09:04:56.460Z",
+      "ingestion_time": "2026-12-18T09:04:56.460Z",
+      "source_pseudonym": "src_d014a93922",
+      "decoy_id": "opencanary_low",
+      "target_service": "http_api",
+      "event_type": "external_site_heartbeat",
+      "features": {
+        "path": "/health",
+        "path_category": "health",
+        "auth_outcome": "none",
+        "exploit_indicator": false,
+        "exploit_type": "none",
+        "command_family": "none"
+      },
+      "website_id": "demo-target",
+      "website_name": "Demo Target",
+      "source_label": "aegis_middleware"
+    }
+  ],
+  "quarantined": [],
+  "duplicateCount": 0,
+  "context": {
+    "context_version": "1.0.0",
+    "missing_context": false,
+    "network_zone": "dmz",
+    "asset_criticality": 0.85,
+    "current_alert_severity": 0.7,
+    "host_cpu_utilization": 0.35,
+    "high_interaction_approved": false,
+    "min_confidence_threshold": 0.5,
+    "decoys": [
+      {
+        "id": "opencanary_low",
+        "name": "OpenCanary Port Sweep Decoy",
+        "tier": "low",
+        "services": [
+          "port_sweep",
+          "ftp",
+          "http",
+          "ssh"
+        ],
+        "zones": [
+          "dmz",
+          "internal",
+          "research_lab"
+        ],
+        "allowlisted": true,
+        "healthy": true,
+        "telemetry_value": 0.45,
+        "cost_risk": 0.1,
+        "last_health_check": "2026-12-18T07:57:48.635Z",
+        "port_binding": "127.0.0.1:2121,8888"
+      },
+      {
+        "id": "cowrie_ssh",
+        "name": "Cowrie SSH/Telnet Medium Decoy",
+        "tier": "medium",
+        "services": [
+          "ssh",
+          "telnet"
+        ],
+        "zones": [
+          "dmz",
+          "internal"
+        ],
+        "allowlisted": true,
+        "healthy": true,
+        "telemetry_value": 0.8,
+        "cost_risk": 0.3,
+        "last_health_check": "2026-12-18T07:57:48.635Z",
+        "port_binding": "127.0.0.1:2222"
+      },
+      {
+        "id": "vuln_web_api",
+        "name": "Vulnerable Web API Container",
+        "tier": "medium",
+        "services": [
+          "http_api",
+          "http"
+        ],
+        "zones": [
+          "dmz"
+        ],
+        "allowlisted": true,
+        "healthy": true,
+        "telemetry_value": 0.82,
+        "cost_risk": 0.35,
+        "last_health_check": "2026-12-18T07:57:48.635Z",
+        "port_binding": "127.0.0.1:8080"
+      },
+      {
+        "id": "isolated_kvm_vm",
+        "name": "Isolated High-Interaction KVM VM",
+        "tier": "high",
+        "services": [
+          "ssh",
+          "http_api",
+          "multi"
+        ],
+        "zones": [
+          "research_lab"
+        ],
+        "allowlisted": true,
+        "healthy": true,
+        "telemetry_value": 0.96,
+        "cost_risk": 0.85,
+        "last_health_check": "2026-12-18T07:57:48.635Z",
+        "port_binding": "isolated_bridge_only"
+      }
+    ]
+  },
+  "policyConfig": {
+    "weights": {
+      "w1": 0.4,
+      "w2": 0.3,
+      "w3": 0.2,
+      "w4": 0.1
+    },
+    "normalize_weights": true,
+    "execution_mode": "recommendation_only",
+    "profiler_mode": "rule_engine_v1",
+    "sessionization_mode": "inactivity_timeout",
+    "inactivity_timeout_minutes": 5
+  },
+  "decisions": [
+    {
+      "decision_id": "0cdc22b5-8923-43ee-bb31-a03c1ed61b0b",
+      "logged_at": "2026-12-18T07:57:48.638Z",
+      "session_id": "sess_src_ee48c347d4_20261218T073948_1",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "selected_decoy": "vuln_web_api",
+      "fallback_used": false,
+      "execution_mode": "recommendation_only",
+      "policy_version": "2026.2-context-aware",
+      "weights": {
+        "w1": 0.4,
+        "w2": 0.3,
+        "w3": 0.2,
+        "w4": 0.1
+      },
+      "behaviour_profile": {
+        "stage": "reconnaissance",
+        "confidence": 0.86,
+        "evidence": [
+          "Broad probing: 5 service(s), 8 distinct path(s), 30 req/min"
+        ],
+        "primary_service": "http_api",
+        "profiler_mode": "rule_engine_v1"
+      },
+      "context_version": "1.0.0",
+      "missing_context": false,
+      "candidates_ranked": [
+        {
+          "decoy_id": "vuln_web_api",
+          "name": "Vulnerable Web API Container",
+          "tier": "medium",
+          "score": 0.629,
+          "breakdown": {
+            "B": 0.5,
+            "C": 1,
+            "T": 0.82,
+            "K": 0.35
+          }
+        },
+        {
+          "decoy_id": "opencanary_low",
+          "name": "OpenCanary Port Sweep Decoy",
+          "tier": "low",
+          "score": 0.589,
+          "breakdown": {
+            "B": 0.92,
+            "C": 0.47,
+            "T": 0.45,
+            "K": 0.1
+          }
+        },
+        {
+          "decoy_id": "cowrie_ssh",
+          "name": "Cowrie SSH/Telnet Medium Decoy",
+          "tier": "medium",
+          "score": 0.485,
+          "breakdown": {
+            "B": 0.4,
+            "C": 0.65,
+            "T": 0.8,
+            "K": 0.3
+          }
+        }
+      ],
+      "rejected_candidates": [
+        {
+          "decoy_id": "isolated_kvm_vm",
+          "name": "Isolated High-Interaction KVM VM",
+          "gate": "scope_gate",
+          "reason": "High-interaction option rejected by containment policy (Scope Gate 5.6)"
+        }
+      ],
+      "rationale": "Profile classified as reconnaissance (conf=0.86); Vulnerable Web API Container selected (S=0.629: B=0.5, C=1, T=0.82, K=0.35). Rejected 1 candidate(s) via safety/resource gates.",
+      "decision_latency_ms": 0.306,
+      "record_hash": "22805230ebea45690fb44e9b7e5cc175972f79803c351942c00d4830552b2f4f"
+    },
+    {
+      "decision_id": "6bbba59e-c9bf-40b8-b460-ba7104566abe",
+      "logged_at": "2026-12-18T07:57:48.638Z",
+      "session_id": "sess_src_3bf13a1c72_20261218T074548_1",
+      "prev_hash": "22805230ebea45690fb44e9b7e5cc175972f79803c351942c00d4830552b2f4f",
+      "selected_decoy": "cowrie_ssh",
+      "fallback_used": false,
+      "execution_mode": "recommendation_only",
+      "policy_version": "2026.2-context-aware",
+      "weights": {
+        "w1": 0.4,
+        "w2": 0.3,
+        "w3": 0.2,
+        "w4": 0.1
+      },
+      "behaviour_profile": {
+        "stage": "credential_probing",
+        "confidence": 0.91,
+        "evidence": [
+          "High authentication failure ratio (100%) across 8 attempts"
+        ],
+        "primary_service": "ssh",
+        "profiler_mode": "rule_engine_v1"
+      },
+      "context_version": "1.0.0",
+      "missing_context": false,
+      "candidates_ranked": [
+        {
+          "decoy_id": "cowrie_ssh",
+          "name": "Cowrie SSH/Telnet Medium Decoy",
+          "tier": "medium",
+          "score": 0.81,
+          "breakdown": {
+            "B": 0.95,
+            "C": 1,
+            "T": 0.8,
+            "K": 0.3
+          }
+        },
+        {
+          "decoy_id": "vuln_web_api",
+          "name": "Vulnerable Web API Container",
+          "tier": "medium",
+          "score": 0.572,
+          "breakdown": {
+            "B": 0.62,
+            "C": 0.65,
+            "T": 0.82,
+            "K": 0.35
+          }
+        },
+        {
+          "decoy_id": "opencanary_low",
+          "name": "OpenCanary Port Sweep Decoy",
+          "tier": "low",
+          "score": 0.506,
+          "breakdown": {
+            "B": 0.45,
+            "C": 0.82,
+            "T": 0.45,
+            "K": 0.1
+          }
+        }
+      ],
+      "rejected_candidates": [
+        {
+          "decoy_id": "isolated_kvm_vm",
+          "name": "Isolated High-Interaction KVM VM",
+          "gate": "scope_gate",
+          "reason": "High-interaction option rejected by containment policy (Scope Gate 5.6)"
+        }
+      ],
+      "rationale": "Profile classified as credential_probing (conf=0.91); Cowrie SSH/Telnet Medium Decoy selected (S=0.810: B=0.95, C=1, T=0.8, K=0.3). Rejected 1 candidate(s) via safety/resource gates.",
+      "decision_latency_ms": 0.033,
+      "record_hash": "ab40a6e3205c7c391675b3e8492409ee3f68864e468463c447cdaba260de3b4a"
+    },
+    {
+      "decision_id": "99ad7382-acdf-461a-8964-06f026af7956",
+      "logged_at": "2026-12-18T07:57:48.638Z",
+      "session_id": "sess_src_efb3d84564_20261218T075048_1",
+      "prev_hash": "ab40a6e3205c7c391675b3e8492409ee3f68864e468463c447cdaba260de3b4a",
+      "selected_decoy": "vuln_web_api",
+      "fallback_used": false,
+      "execution_mode": "recommendation_only",
+      "policy_version": "2026.2-context-aware",
+      "weights": {
+        "w1": 0.4,
+        "w2": 0.3,
+        "w3": 0.2,
+        "w4": 0.1
+      },
+      "behaviour_profile": {
+        "stage": "exploitation",
+        "confidence": 0.92,
+        "evidence": [
+          "Detected 3 exploit-like payload pattern(s)"
+        ],
+        "primary_service": "http_api",
+        "profiler_mode": "rule_engine_v1"
+      },
+      "context_version": "1.0.0",
+      "missing_context": false,
+      "candidates_ranked": [
+        {
+          "decoy_id": "vuln_web_api",
+          "name": "Vulnerable Web API Container",
+          "tier": "medium",
+          "score": 0.809,
+          "breakdown": {
+            "B": 0.95,
+            "C": 1,
+            "T": 0.82,
+            "K": 0.35
+          }
+        },
+        {
+          "decoy_id": "cowrie_ssh",
+          "name": "Cowrie SSH/Telnet Medium Decoy",
+          "tier": "medium",
+          "score": 0.545,
+          "breakdown": {
+            "B": 0.55,
+            "C": 0.65,
+            "T": 0.8,
+            "K": 0.3
+          }
+        },
+        {
+          "decoy_id": "opencanary_low",
+          "name": "OpenCanary Port Sweep Decoy",
+          "tier": "low",
+          "score": 0.321,
+          "breakdown": {
+            "B": 0.25,
+            "C": 0.47,
+            "T": 0.45,
+            "K": 0.1
+          }
+        }
+      ],
+      "rejected_candidates": [
+        {
+          "decoy_id": "isolated_kvm_vm",
+          "name": "Isolated High-Interaction KVM VM",
+          "gate": "scope_gate",
+          "reason": "High-interaction option rejected by containment policy (Scope Gate 5.6)"
+        }
+      ],
+      "rationale": "Profile classified as exploitation (conf=0.92); Vulnerable Web API Container selected (S=0.809: B=0.95, C=1, T=0.82, K=0.35). Rejected 1 candidate(s) via safety/resource gates.",
+      "decision_latency_ms": 0.028,
+      "record_hash": "223f977521349da422c8bc2732ae39e6f1059e14cd7062a79d542fc015bf2b9b"
+    },
+    {
+      "decision_id": "b571be64-d87d-4d8b-8d05-92f74761630e",
+      "logged_at": "2026-12-18T07:57:48.638Z",
+      "session_id": "sess_src_b69911876a_20261218T075448_1",
+      "prev_hash": "223f977521349da422c8bc2732ae39e6f1059e14cd7062a79d542fc015bf2b9b",
+      "selected_decoy": "cowrie_ssh",
+      "fallback_used": false,
+      "execution_mode": "recommendation_only",
+      "policy_version": "2026.2-context-aware",
+      "weights": {
+        "w1": 0.4,
+        "w2": 0.3,
+        "w3": 0.2,
+        "w4": 0.1
+      },
+      "behaviour_profile": {
+        "stage": "post_compromise",
+        "confidence": 0.88,
+        "evidence": [
+          "Observed 2 distinct shell command families"
+        ],
+        "primary_service": "ssh",
+        "profiler_mode": "rule_engine_v1"
+      },
+      "context_version": "1.0.0",
+      "missing_context": false,
+      "candidates_ranked": [
+        {
+          "decoy_id": "cowrie_ssh",
+          "name": "Cowrie SSH/Telnet Medium Decoy",
+          "tier": "medium",
+          "score": 0.79,
+          "breakdown": {
+            "B": 0.9,
+            "C": 1,
+            "T": 0.8,
+            "K": 0.3
+          }
+        },
+        {
+          "decoy_id": "vuln_web_api",
+          "name": "Vulnerable Web API Container",
+          "tier": "medium",
+          "score": 0.504,
+          "breakdown": {
+            "B": 0.45,
+            "C": 0.65,
+            "T": 0.82,
+            "K": 0.35
+          }
+        },
+        {
+          "decoy_id": "opencanary_low",
+          "name": "OpenCanary Port Sweep Decoy",
+          "tier": "low",
+          "score": 0.386,
+          "breakdown": {
+            "B": 0.15,
+            "C": 0.82,
+            "T": 0.45,
+            "K": 0.1
+          }
+        }
+      ],
+      "rejected_candidates": [
+        {
+          "decoy_id": "isolated_kvm_vm",
+          "name": "Isolated High-Interaction KVM VM",
+          "gate": "scope_gate",
+          "reason": "High-interaction option rejected by containment policy (Scope Gate 5.6)"
+        }
+      ],
+      "rationale": "Profile classified as post_compromise (conf=0.88); Cowrie SSH/Telnet Medium Decoy selected (S=0.790: B=0.9, C=1, T=0.8, K=0.3). Rejected 1 candidate(s) via safety/resource gates.",
+      "decision_latency_ms": 0.056,
+      "record_hash": "f4b27a99a2902cfcaac2f73fe7bc3e411134c2da7b542acd13ae6e43839e1924"
+    },
+    {
+      "decision_id": "19322016-7c89-4c72-a59d-664368fd646c",
+      "logged_at": "2026-12-18T07:57:48.638Z",
+      "session_id": "sess_src_d39dc00cd8_20261218T075648_1",
+      "prev_hash": "f4b27a99a2902cfcaac2f73fe7bc3e411134c2da7b542acd13ae6e43839e1924",
+      "selected_decoy": "opencanary_low",
+      "fallback_used": false,
+      "execution_mode": "recommendation_only",
+      "policy_version": "2026.2-context-aware",
+      "weights": {
+        "w1": 0.4,
+        "w2": 0.3,
+        "w3": 0.2,
+        "w4": 0.1
+      },
+      "behaviour_profile": {
+        "stage": "benign",
+        "confidence": 0.82,
+        "evidence": [
+          "Low-rate normal requests with zero authentication failures or exploit patterns"
+        ],
+        "primary_service": "http_api",
+        "profiler_mode": "rule_engine_v1"
+      },
+      "context_version": "1.0.0",
+      "missing_context": false,
+      "candidates_ranked": [
+        {
+          "decoy_id": "opencanary_low",
+          "name": "OpenCanary Port Sweep Decoy",
+          "tier": "low",
+          "score": 0.627,
+          "breakdown": {
+            "B": 0.88,
+            "C": 0.65,
+            "T": 0.45,
+            "K": 0.1
+          }
+        },
+        {
+          "decoy_id": "vuln_web_api",
+          "name": "Vulnerable Web API Container",
+          "tier": "medium",
+          "score": 0.49,
+          "breakdown": {
+            "B": 0.34,
+            "C": 0.75,
+            "T": 0.82,
+            "K": 0.35
+          }
+        },
+        {
+          "decoy_id": "cowrie_ssh",
+          "name": "Cowrie SSH/Telnet Medium Decoy",
+          "tier": "medium",
+          "score": 0.362,
+          "breakdown": {
+            "B": 0.28,
+            "C": 0.4,
+            "T": 0.8,
+            "K": 0.3
+          }
+        }
+      ],
+      "rejected_candidates": [
+        {
+          "decoy_id": "isolated_kvm_vm",
+          "name": "Isolated High-Interaction KVM VM",
+          "gate": "scope_gate",
+          "reason": "High-interaction option rejected by containment policy (Scope Gate 5.6)"
+        }
+      ],
+      "rationale": "Profile classified as benign (conf=0.82); OpenCanary Port Sweep Decoy selected (S=0.627: B=0.88, C=0.65, T=0.45, K=0.1). Rejected 1 candidate(s) via safety/resource gates.",
+      "decision_latency_ms": 0.041,
+      "record_hash": "b2440ec6dd95ce627627dd150f5d9d8ce246b58a7e3b477004e2d2e665803d35"
+    },
+    {
+      "decision_id": "8cc7bb80-b36e-4b90-99f6-7eb7bc8fadae",
+      "logged_at": "2026-12-18T09:04:56.463Z",
+      "session_id": "sess_src_d014a93922_20261218T090456_1",
+      "prev_hash": "b2440ec6dd95ce627627dd150f5d9d8ce246b58a7e3b477004e2d2e665803d35",
+      "selected_decoy": "opencanary_low",
+      "fallback_used": false,
+      "execution_mode": "recommendation_only",
+      "policy_version": "2026.2-context-aware",
+      "weights": {
+        "w1": 0.4,
+        "w2": 0.3,
+        "w3": 0.2,
+        "w4": 0.1
+      },
+      "behaviour_profile": {
+        "stage": "benign",
+        "confidence": 0.82,
+        "evidence": [
+          "Low-rate normal requests with zero authentication failures or exploit patterns"
+        ],
+        "primary_service": "http_api",
+        "profiler_mode": "rule_engine_v1"
+      },
+      "context_version": "1.0.0",
+      "missing_context": false,
+      "candidates_ranked": [
+        {
+          "decoy_id": "opencanary_low",
+          "name": "OpenCanary Port Sweep Decoy",
+          "tier": "low",
+          "score": 0.627,
+          "breakdown": {
+            "B": 0.88,
+            "C": 0.65,
+            "T": 0.45,
+            "K": 0.1
+          }
+        },
+        {
+          "decoy_id": "vuln_web_api",
+          "name": "Vulnerable Web API Container",
+          "tier": "medium",
+          "score": 0.49,
+          "breakdown": {
+            "B": 0.34,
+            "C": 0.75,
+            "T": 0.82,
+            "K": 0.35
+          }
+        },
+        {
+          "decoy_id": "cowrie_ssh",
+          "name": "Cowrie SSH/Telnet Medium Decoy",
+          "tier": "medium",
+          "score": 0.362,
+          "breakdown": {
+            "B": 0.28,
+            "C": 0.4,
+            "T": 0.8,
+            "K": 0.3
+          }
+        }
+      ],
+      "rejected_candidates": [
+        {
+          "decoy_id": "isolated_kvm_vm",
+          "name": "Isolated High-Interaction KVM VM",
+          "gate": "scope_gate",
+          "reason": "High-interaction option rejected by containment policy (Scope Gate 5.6)"
+        }
+      ],
+      "rationale": "Profile classified as benign (conf=0.82); OpenCanary Port Sweep Decoy selected (S=0.627: B=0.88, C=0.65, T=0.45, K=0.1). Rejected 1 candidate(s) via safety/resource gates.",
+      "decision_latency_ms": 0.188,
+      "record_hash": "e0641c6f82e5702fd9bae82d95f1bafde65625d2f107b90b33bf247872a82e5a"
+    }
+  ],
+  "websites": [
+    {
+      "id": "aegis-corp",
+      "name": "Aegis Corporation",
+      "domain": "http://localhost:3000/aegis",
+      "environment": "production_demo",
+      "status": "online",
+      "monitoring_enabled": true,
+      "health": "healthy",
+      "last_event_at": "2026-12-18T08:58:20.362Z",
+      "event_sources": {
+        "web_middleware": true,
+        "auth_logs": true,
+        "api_gateway": true,
+        "decoy_telemetry": true
+      },
+      "assigned_decoys": [
+        "opencanary_low",
+        "vuln_web_api",
+        "cowrie_ssh"
+      ],
+      "integration_key": "aegis_live_98f21a4c",
+      "total_events_collected": 14,
+      "suspicious_events_collected": 8,
+      "created_at": "2026-12-18T08:58:20.362Z"
+    },
+    {
+      "id": "employee-portal",
+      "name": "Employee Portal",
+      "domain": "https://portal.aegis-corp.local",
+      "environment": "production_demo",
+      "status": "online",
+      "monitoring_enabled": true,
+      "health": "healthy",
+      "last_event_at": "2026-12-18T08:55:20.362Z",
+      "event_sources": {
+        "web_middleware": true,
+        "auth_logs": true,
+        "api_gateway": false,
+        "decoy_telemetry": true
+      },
+      "assigned_decoys": [
+        "opencanary_low",
+        "cowrie_ssh"
+      ],
+      "integration_key": "aegis_emp_44d10c7b",
+      "total_events_collected": 9,
+      "suspicious_events_collected": 3,
+      "created_at": "2026-12-18T08:58:20.362Z"
+    },
+    {
+      "id": "api-services",
+      "name": "API Services",
+      "domain": "https://api.aegis-corp.local",
+      "environment": "staging",
+      "status": "offline",
+      "monitoring_enabled": false,
+      "health": "warning",
+      "last_event_at": "2026-12-18T08:10:20.362Z",
+      "event_sources": {
+        "web_middleware": false,
+        "auth_logs": true,
+        "api_gateway": true,
+        "decoy_telemetry": true
+      },
+      "assigned_decoys": [
+        "vuln_web_api"
+      ],
+      "integration_key": "aegis_api_71b9e204",
+      "total_events_collected": 6,
+      "suspicious_events_collected": 4,
+      "created_at": "2026-12-18T08:58:20.362Z"
+    }
+  ],
+  "alerts": [],
+  "decoyInteractions": [],
+  "selfAuditReports": [
+    {
+      "run_id": "09a77d56-39e4-4e7a-a1c7-4d2bab99ee3d",
+      "checked_at": "2026-12-18T08:58:31.231Z",
+      "overall_status": "attention_required",
+      "passed_count": 4,
+      "total_count": 5,
+      "checks": [
+        {
+          "id": "bc42c291-28bb-42b0-be64-6ef0fedf6b66",
+          "name": "Isolated Decoy Availability & Health",
+          "category": "decoy_health",
+          "status": "pass",
+          "detail": "4/4 allowlisted decoys healthy and egress-isolated.",
+          "checked_at": "2026-12-18T08:58:31.231Z"
+        },
+        {
+          "id": "6aa9ca8d-4a7a-49ec-be35-e002dd9e1604",
+          "name": "Monitored Website Configuration Consistency",
+          "category": "config_consistency",
+          "status": "pass",
+          "detail": "2 active website(s) have valid event sources and assigned decoys.",
+          "checked_at": "2026-12-18T08:58:31.231Z"
+        },
+        {
+          "id": "bc325486-ff1d-4901-9ccd-0ae6338d69ec",
+          "name": "Central Backend Event Delivery",
+          "category": "event_delivery",
+          "status": "warning",
+          "detail": "Waiting for first live interaction event from Aegis Corporation.",
+          "checked_at": "2026-12-18T08:58:31.231Z"
+        },
+        {
+          "id": "312c248c-5179-4194-bef9-abdc6f708da4",
+          "name": "Tamper-Evident SHA-256 Audit Chain",
+          "category": "config_consistency",
+          "status": "pass",
+          "detail": "5 decision records verified with zero chain breaks.",
+          "checked_at": "2026-12-18T08:58:31.231Z"
+        },
+        {
+          "id": "23909018-280d-452e-a1cf-18b91145cffe",
+          "name": "Detection Engine Sanity & False-Positive Check",
+          "category": "detection_accuracy",
+          "status": "pass",
+          "detail": "Profiler (rule_engine_v1) accurately separated benign baseline and exploit probe.",
+          "checked_at": "2026-12-18T08:58:31.231Z"
+        }
+      ]
+    },
+    {
+      "run_id": "5a861b66-1a2d-4464-95e8-fea479b9b14b",
+      "checked_at": "2026-12-18T08:58:20.513Z",
+      "overall_status": "attention_required",
+      "passed_count": 4,
+      "total_count": 5,
+      "checks": [
+        {
+          "id": "770aa693-2fd9-417a-8751-bd889b96b8d9",
+          "name": "Isolated Decoy Availability & Health",
+          "category": "decoy_health",
+          "status": "pass",
+          "detail": "4/4 allowlisted decoys healthy and egress-isolated.",
+          "checked_at": "2026-12-18T08:58:20.513Z"
+        },
+        {
+          "id": "8250cacb-20f7-40b5-8a87-2b3ba8b612c6",
+          "name": "Monitored Website Configuration Consistency",
+          "category": "config_consistency",
+          "status": "pass",
+          "detail": "2 active website(s) have valid event sources and assigned decoys.",
+          "checked_at": "2026-12-18T08:58:20.513Z"
+        },
+        {
+          "id": "74b697f1-e028-46f6-a619-016a069688c7",
+          "name": "Central Backend Event Delivery",
+          "category": "event_delivery",
+          "status": "warning",
+          "detail": "Waiting for first live interaction event from Aegis Corporation.",
+          "checked_at": "2026-12-18T08:58:20.513Z"
+        },
+        {
+          "id": "d867ee44-02c4-45e5-b98e-04a8fc297e43",
+          "name": "Tamper-Evident SHA-256 Audit Chain",
+          "category": "config_consistency",
+          "status": "pass",
+          "detail": "5 decision records verified with zero chain breaks.",
+          "checked_at": "2026-12-18T08:58:20.513Z"
+        },
+        {
+          "id": "8430a56a-abd5-43c9-af07-77654b641ac0",
+          "name": "Detection Engine Sanity & False-Positive Check",
+          "category": "detection_accuracy",
+          "status": "pass",
+          "detail": "Profiler (rule_engine_v1) accurately separated benign baseline and exploit probe.",
+          "checked_at": "2026-12-18T08:58:20.513Z"
+        }
+      ]
+    }
+  ]
+}
